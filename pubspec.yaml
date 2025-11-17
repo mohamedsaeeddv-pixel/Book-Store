@@ -1,0 +1,44 @@
+name: book_store
+description: A new Flutter project.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=2.17.6 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cached_network_image: ^3.2.3
+  cupertino_icons: ^1.0.2
+  equatable: ^2.0.5
+  flutter_bloc: ^9.1.1
+  font_awesome_flutter: ^10.2.1
+  go_router: ^17.0.0
+  google_fonts: ^4.0.5
+  url_launcher: ^6.3.2
+  flutter_svg: ^2.0.4
+  dartz: ^0.10.1
+  dio: ^5.9.0
+  get_it: ^9.0.5
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_lints: ^2.0.0
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.10.0
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/bookStoreIcon.webp"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: GT Sectra Fine
+      fonts:
+        - asset: assets/fonts/GT Sectra Fine Regular.ttf
